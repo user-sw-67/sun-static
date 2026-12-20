@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0910">
+  <title>Sun &amp; Static — музыкальный фестиваль на Ладоге, 14–16 августа 2027</title>
+  <meta name="description" content="Sun &amp; Static — три дня музыки, света и закатов на берегу Ладожского озера. 36 артистов, три сцены, кемпинг и ночная электроника. 14–16 августа 2027.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b0910'/%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%23ffb347'/%3E%3Cstop offset='.55' stop-color='%23ff5f6d'/%3E%3Cstop offset='1' stop-color='%237b6cff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='27' r='13' fill='url(%23g)'/%3E%3Cpath d='M10 47h8l3-7 4 13 4-19 4 22 4-15 3 6h10' fill='none' stroke='%23c8ff5e' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <noscript><style>.loader { display: none !important; } [data-reveal] { opacity: 1 !important; transform: none !important; }</style></noscript>
+
+  <div class="noise" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+  <div class="loader" id="loader" role="status" aria-label="Загружаем фестиваль">
+    <div class="loader__mark" aria-hidden="true">
+      <span class="loader__sun"></span>
+      <span class="loader__ring"></span>
+    </div>
+    <p class="loader__text">SUN <span>&</span> STATIC</p>
+    <div class="loader__bar"><span></span></div>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="Sun and Static — на главную">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="38" height="38" fill="none">
+            <circle cx="20" cy="18" r="10" fill="url(#logoGrad)"/>
+            <path d="M4 30h6l2-5 3 10 3-14 3 16 3-11 2 4h8" stroke="#c8ff5e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="8" y1="8" x2="32" y2="30" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ffb347"/>
+                <stop offset=".55" stop-color="#ff5f6d"/>
+                <stop offset="1" stop-color="#7b6cff"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo__text">SUN <span>&amp;</span> STATIC</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a class="nav__link" href="#about">О фестивале</a>
+        <a class="nav__link" href="#stages">Сцены</a>
+        <a class="nav__link" href="#lineup">Лайн-ап</a>
+        <a class="nav__link" href="#builder">Собрать уикенд</a>
+        <a class="nav__link" href="#faq">Вопросы</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#tickets" class="btn btn--small btn--primary header__cta">Купить билет</a>
+        <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+      <a href="#about"><span>01</span> О фестивале</a>
+      <a href="#stages"><span>02</span> Сцены</a>
+      <a href="#lineup"><span>03</span> Лайн-ап</a>
+      <a href="#builder"><span>04</span> Собрать уикенд</a>
+      <a href="#tickets"><span>05</span> Билеты</a>
+      <a href="#faq"><span>06</span> Вопросы</a>
+      <a href="#contact"><span>07</span> Контакты</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <p>14–16 августа 2027<br>Карелия, берег Ладоги</p>
+      <a href="#tickets" class="btn btn--primary">Купить билет</a>
+    </div>
+  </div>
+
+  <main>
+
+    <section class="hero" id="top">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__grid"></div>
+        <div class="hero__sun" id="heroSun"></div>
+        <div class="hero__grain"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <div class="hero__eyebrow" data-reveal>
+            <span class="pulse-dot"></span>
+            14–16 августа 2027 · Карелия
+          </div>
+
+          <h1 class="hero__title" data-reveal style="--d:.08s">
+            <span class="hero__line">SUN <span class="hero__amp">&amp;</span></span>
+            <span class="hero__line hero__line--static" data-text="STATIC">STATIC</span>
+          </h1>
+
+          <p class="hero__lead" data-reveal style="--d:.16s">
+            Три дня музыки на берегу Ладожского озера. Закаты, которые не заканчиваются,
+            и звук, который остаётся с тобой до следующего лета.
+          </p>
+
+          <div class="hero__actions" data-reveal style="--d:.24s">
+            <a href="#tickets" class="btn btn--primary">
+              Выбрать билет
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#lineup" class="btn btn--ghost">Смотреть лайн-ап</a>
+          </div>
+
+          <div class="hero__note" data-reveal style="--d:.3s">
+            <span>18+ · вход по билетам</span>
+            <span>кемпинг открыт с 13 августа</span>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="disc-wrap" id="discWrap">
+            <div class="disc__ring"></div>
+            <div class="disc">
+              <span class="disc__scan"></span>
+              <span class="disc__label">SUN<br>SET<br>2027</span>
+            </div>
+          </div>
+
+          <div class="float-card float-card--date" data-tilt>
+            <span class="float-card__label">Даты</span>
+            <strong>14 — 16<br>августа</strong>
+            <span class="float-card__small">три дня без пауз</span>
+          </div>
+
+          <div class="float-card float-card--place" data-tilt>
+            <span class="float-card__label">Локация</span>
+            <strong>LAKE<br>LADOGA</strong>
+            <span class="float-card__small">Карелия · 61°47′ N</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero__bottom">
+        <div class="countdown" id="countdown" aria-label="До начала фестиваля">
+          <div class="countdown__cell"><strong id="cdDays">000</strong><span>дней</span></div>
+          <div class="countdown__cell"><strong id="cdHours">00</strong><span>часов</span></div>
+          <div class="countdown__cell"><strong id="cdMinutes">00</strong><span>минут</span></div>
+          <div class="countdown__cell"><strong id="cdSeconds">00</strong><span>секунд</span></div>
+        </div>
+
+        <div class="hero__metrics">
+          <div><strong>36</strong><span>артистов</span></div>
+          <div><strong>03</strong><span>сцены</span></div>
+          <div><strong>48</strong><span>часов музыки</span></div>
+          <div><strong>25k</strong><span>гостей</span></div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <div class="marquee__group">
+            <span>Sun &amp; Static</span><i>✦</i><span>14–16.08.2027</span><i>✦</i><span>Lake Ladoga</span><i>✦</i><span>36 artists</span><i>✦</i><span>three stages</span><i>✦</i><span>sunset sets</span><i>✦</i>
+          </div>
+          <div class="marquee__group">
+            <span>Sun &amp; Static</span><i>✦</i><span>14–16.08.2027</span><i>✦</i><span>Lake Ladoga</span><i>✦</i><span>36 artists</span><i>✦</i><span>three stages</span><i>✦</i><span>sunset sets</span><i>✦</i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">01 — о фестивале</span>
+          <span class="section__meta">Ладога · Карелия</span>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__intro" data-reveal>
+            <h2 class="h2">Музыка на границе <em>света</em> и шума</h2>
+            <p class="lead">Sun &amp; Static — это не просто сцена у озера. Это место, где закат становится частью лайн-апа, а лес — самым большим залом на свете.</p>
+          </div>
+
+          <div class="about__text" data-reveal style="--d:.1s">
+            <p>Мы собираем артистов, которым тесно в клубах: от больших поп-шоу до экспериментальной электроники. Днём здесь звучат гитары и акустика, ночью включается свет, и фестиваль меняет правила.</p>
+            <p>Три сцены, кемпинг, маркет независимых брендов и еда от местных фермеров. Всё, чтобы три дня можно было не думать ни о чём, кроме следующего трека.</p>
+            <a href="#lineup" class="link-arrow">
+              Смотреть лайн-ап
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="stats" data-reveal>
+          <div class="stats__item"><strong>36</strong><span>артистов из 9 стран</span></div>
+          <div class="stats__item"><strong>03</strong><span>сцены у воды и в лесу</span></div>
+          <div class="stats__item"><strong>48</strong><span>часов непрерывной музыки</span></div>
+          <div class="stats__item"><strong>25k</strong><span>гостей на одном берегу</span></div>
+        </div>
+
+        <div class="features">
+          <article class="feature" data-reveal>
+            <span class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+            </span>
+            <h3>Закат как хедлайнер</h3>
+            <p>Главная сцена развёрнута к озеру. Последний час перед темнотой — отдельное шоу, которое нельзя повторить.</p>
+          </article>
+
+          <article class="feature" data-reveal style="--d:.08s">
+            <span class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 9v6M8 6v12M12 3v18M16 7v10M20 10v4"/></svg>
+            </span>
+            <h3>Звук без компромиссов</h3>
+            <p>Линейные массивы, тихие зоны и радиогид для тех, кто хочет слышать каждую деталь. Громко, но не больно.</p>
+          </article>
+
+          <article class="feature" data-reveal style="--d:.16s">
+            <span class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20l6-16 6 10 2-4 4 10H3z"/></svg>
+            </span>
+            <h3>Три дня без суеты</h3>
+            <p>Кемпинг, глэмпинг, завтраки, маркет и лесные тропы. Можно приехать за музыкой и остаться за тишиной.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stages" id="stages">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">02 — сцены</span>
+          <span class="section__meta">три состояния</span>
+        </div>
+        <h2 class="h2" data-reveal>Три сцены. <em>Три состояния.</em></h2>
+
+        <div class="stage-grid">
+          <article class="stage-card stage-card--sun" data-reveal>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Lucca_Summer_Festival_stage_2023.jpg/1280px-Lucca_Summer_Festival_stage_2023.jpg" alt="Главная сцена фестиваля с большим светом" loading="lazy" decoding="async">
+            <span class="stage-card__num">01</span>
+            <div class="stage-card__body">
+              <span class="stage-card__tag">Главная сцена</span>
+              <h3>SUN</h3>
+              <p>Большие имена, закатные сеты и хор на двадцать пять тысяч голосов. Здесь начинается всё самое громкое.</p>
+              <ul>
+                <li>12 000 гостей</li>
+                <li>с 16:00 до 23:00</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="stage-card stage-card--forest" data-reveal style="--d:.08s">
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Common_Stage_at_Victorious_Festival_2016.jpg/1280px-Common_Stage_at_Victorious_Festival_2016.jpg" alt="Лесная сцена с живой музыкой" loading="lazy" decoding="async">
+            <span class="stage-card__num">02</span>
+            <div class="stage-card__body">
+              <span class="stage-card__tag">Лесная сцена</span>
+              <h3>FOREST</h3>
+              <p>Акустика, инди и фолк среди сосен. Сцена, где слышно, как дышит лес, а не соседний бас.</p>
+              <ul>
+                <li>4 000 гостей</li>
+                <li>с 15:00 до 21:00</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="stage-card stage-card--static" data-reveal style="--d:.16s">
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/DB23_--_Fire_Stage_by_Night.jpg/1280px-DB23_--_Fire_Stage_by_Night.jpg" alt="Ночная электронная сцена с лазерами" loading="lazy" decoding="async">
+            <span class="stage-card__num">03</span>
+            <div class="stage-card__body">
+              <span class="stage-card__tag">Ночная сцена</span>
+              <h3>STATIC</h3>
+              <p>Электроника, техно и визуальные шоу до рассвета. Место, где слово «тишина» временно отменяется.</p>
+              <ul>
+                <li>6 000 гостей</li>
+                <li>с 20:00 до 04:00</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section lineup" id="lineup">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">03 — лайн-ап</span>
+          <span class="section__meta">36 артистов · 3 дня</span>
+        </div>
+
+        <div class="lineup__head">
+          <h2 class="h2" data-reveal>Выбери свой <em>день</em></h2>
+          <p class="lineup__lead" data-reveal style="--d:.08s">12 имён уже подтверждены. Нажми на карточку, чтобы узнать больше, а сердечко сохранит артиста в твоём списке.</p>
+        </div>
+
+        <div class="lineup__bar" data-reveal>
+          <div class="filter" role="group" aria-label="Фильтр артистов по дням">
+            <button class="filter__btn is-active" type="button" data-day="all">Все дни</button>
+            <button class="filter__btn" type="button" data-day="1">14 августа</button>
+            <button class="filter__btn" type="button" data-day="2">15 августа</button>
+            <button class="filter__btn" type="button" data-day="3">16 августа</button>
+          </div>
+          <button class="fav-toggle" id="favToggle" type="button" aria-pressed="false">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+            В избранном: <span id="favCount">0</span>
+          </button>
+        </div>
+
+        <div class="lineup__grid" id="lineupGrid"></div>
+        <p class="lineup__empty" id="lineupEmpty" hidden>Здесь пока пусто. Добавь артистов в избранное — и они появятся в этом списке.</p>
+      </div>
+    </section>
+
+    <section class="section gallery" id="atmosphere">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">04 — атмосфера</span>
+          <span class="section__meta">2026 · послесловие</span>
+        </div>
+        <div class="gallery__head">
+          <h2 class="h2" data-reveal>Как звучит <em>закат</em></h2>
+          <p class="gallery__lead" data-reveal style="--d:.08s">Несколько кадров с прошлого года. В 2027-м будет ещё больше света, людей и музыки.</p>
+        </div>
+
+        <div class="gallery__grid">
+          <figure class="gallery__item gallery__item--wide" data-reveal>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/2014_Woodstock_009_Scena_g%C5%82%C3%B3wna.jpg/1280px-2014_Woodstock_009_Scena_g%C5%82%C3%B3wna.jpg" alt="Толпа перед главной сценой на закате" loading="lazy" decoding="async">
+            <figcaption>Главная сцена · 21:40</figcaption>
+          </figure>
+          <figure class="gallery__item" data-reveal style="--d:.06s">
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/2016_Woodstock_057_G%C5%82%C3%B3wna_Scena.jpg/1280px-2016_Woodstock_057_G%C5%82%C3%B3wna_Scena.jpg" alt="Свет над сценой во время вечернего сета" loading="lazy" decoding="async">
+            <figcaption>Свет · 22:15</figcaption>
+          </figure>
+          <figure class="gallery__item" data-reveal style="--d:.12s">
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/30_PolAndRock_Festival%2C_2024%2C_du%C5%BCa_scena%2C_Coma%2C_widok_od_zaplecza_na_scen%C4%99_i_publiczno%C5%9B%C4%87%2C_KsP_265.jpg/1280px-30_PolAndRock_Festival%2C_2024%2C_du%C5%BCa_scena%2C_Coma%2C_widok_od_zaplecza_na_scen%C4%99_i_publiczno%C5%9B%C4%87%2C_KsP_265.jpg" alt="Вид со сцены на публику" loading="lazy" decoding="async">
+            <figcaption>Вид со сцены · 23:00</figcaption>
+          </figure>
+          <figure class="gallery__item" data-reveal style="--d:.18s">
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/2008-08_Przystanek_Woodstock_3.jpg/1280px-2008-08_Przystanek_Woodstock_3.jpg" alt="Ночная публика под светом прожекторов" loading="lazy" decoding="async">
+            <figcaption>Ночная сцена · 01:20</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section builder" id="builder">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">05 — конструктор</span>
+          <span class="section__meta">цена на одного гостя</span>
+        </div>
+        <div class="builder__head">
+          <h2 class="h2" data-reveal>Собери свой <em>уикенд</em></h2>
+          <p class="builder__lead" data-reveal style="--d:.08s">Выбери дни, жильё и мелочи, которые сделают поездку удобнее. Стоимость пересчитывается сразу.</p>
+        </div>
+
+        <div class="builder__grid">
+          <div class="builder__options" data-reveal>
+            <fieldset class="builder__group">
+              <legend>Дни фестиваля <span>билеты</span></legend>
+              <div class="day-chips">
+                <label class="day-chip">
+                  <input type="checkbox" data-day-price="2900" value="14 августа" checked>
+                  <span><b>14</b> августа<em>2 900 ₽</em></span>
+                </label>
+                <label class="day-chip">
+                  <input type="checkbox" data-day-price="2900" value="15 августа" checked>
+                  <span><b>15</b> августа<em>2 900 ₽</em></span>
+                </label>
+                <label class="day-chip">
+                  <input type="checkbox" data-day-price="2900" value="16 августа" checked>
+                  <span><b>16</b> августа<em>2 900 ₽</em></span>
+                </label>
+              </div>
+              <p class="builder__hint">Все три дня — скидка 15% на билеты.</p>
+            </fieldset>
+
+            <fieldset class="builder__group">
+              <legend>Где жить <span>на весь уикенд</span></legend>
+              <div class="radio-grid">
+                <label class="radio-card">
+                  <input type="radio" name="stay" value="Без проживания" data-stay-price="0" checked>
+                  <span><strong>Без проживания</strong><small>Приезжаю на день</small><em>0 ₽</em></span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="stay" value="Кемпинг" data-stay-price="3900">
+                  <span><strong>Кемпинг</strong><small>Место под палатку</small><em>3 900 ₽</em></span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="stay" value="Глэмпинг" data-stay-price="9900">
+                  <span><strong>Глэмпинг</strong><small>Готовый шатёр с кроватью</small><em>9 900 ₽</em></span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="stay" value="Отель" data-stay-price="18900">
+                  <span><strong>Отель</strong><small>Трансфер до площадки</small><em>18 900 ₽</em></span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="builder__group">
+              <legend>Дополнительно <span>по желанию</span></legend>
+              <div class="extra-grid">
+                <label class="check-card">
+                  <input type="checkbox" data-extra-price="4500" value="Трансфер из Москвы">
+                  <span><strong>Трансфер из Москвы</strong><em>4 500 ₽</em></span>
+                </label>
+                <label class="check-card">
+                  <input type="checkbox" data-extra-price="3200" value="Мерч-набор">
+                  <span><strong>Мерч-набор</strong><em>3 200 ₽</em></span>
+                </label>
+                <label class="check-card">
+                  <input type="checkbox" data-extra-price="1500" value="Парковка">
+                  <span><strong>Парковка</strong><em>1 500 ₽</em></span>
+                </label>
+                <label class="check-card">
+                  <input type="checkbox" data-extra-price="2400" value="Завтраки">
+                  <span><strong>Завтраки</strong><em>2 400 ₽</em></span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+
+          <aside class="builder__summary" data-reveal style="--d:.1s">
+            <span class="builder__summary-label">Твой уикенд</span>
+            <div class="builder__total">
+              <strong id="builderTotal">7 395 ₽</strong>
+              <small>на одного гостя</small>
+            </div>
+            <ul class="builder__breakdown" id="builderBreakdown"></ul>
+            <p class="builder__save" id="builderSave"></p>
+            <button class="btn btn--primary btn--full" type="button" id="builderSubmit">Оформить заявку</button>
+            <p class="builder__note" id="builderNote">Можно изменить состав до оплаты. Места в кемпинге ограничены.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tickets" id="tickets">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">06 — билеты</span>
+          <span class="section__meta">цены до 1 июня</span>
+        </div>
+        <div class="tickets__head">
+          <h2 class="h2" data-reveal>Выбери свой <em>формат</em></h2>
+          <div class="pricing-toggle" role="group" aria-label="Длительность билета" data-reveal style="--d:.08s">
+            <button class="is-active" type="button" data-term="3">3 дня</button>
+            <button type="button" data-term="1">1 день</button>
+          </div>
+        </div>
+
+        <div class="plans">
+          <article class="plan" data-reveal>
+            <div class="plan__top">
+              <span class="plan__name">Стандарт</span>
+              <span class="plan__desc">Всё главное без лишнего</span>
+            </div>
+            <div class="plan__price"><span data-price-3="7900" data-price-1="3500">7 900 ₽</span><small>за человека</small></div>
+            <ul class="plan__list">
+              <li>Все три сцены</li>
+              <li>Вход на три дня</li>
+              <li>Маркет и фудкорт</li>
+              <li>Бесплатная вода</li>
+            </ul>
+            <button class="btn btn--ghost btn--full plan__btn" type="button" data-plan="Стандарт" data-term="3">Выбрать «Стандарт»</button>
+          </article>
+
+          <article class="plan plan--popular" data-reveal style="--d:.08s">
+            <span class="plan__badge">Выбор большинства</span>
+            <div class="plan__top">
+              <span class="plan__name">Комфорт</span>
+              <span class="plan__desc">Больше свободы и меньше очередей</span>
+            </div>
+            <div class="plan__price"><span data-price-3="13900" data-price-1="6500">13 900 ₽</span><small>за человека</small></div>
+            <ul class="plan__list">
+              <li>Всё из «Стандарта»</li>
+              <li>Кемпинг включён</li>
+              <li>Отдельный вход и lounge</li>
+              <li>Зарядки и душевые</li>
+            </ul>
+            <button class="btn btn--primary btn--full plan__btn" type="button" data-plan="Комфорт" data-term="3">Выбрать «Комфорт»</button>
+          </article>
+
+          <article class="plan" data-reveal style="--d:.16s">
+            <div class="plan__top">
+              <span class="plan__name">Резидент</span>
+              <span class="plan__desc">Для тех, кто хочет быть ближе</span>
+            </div>
+            <div class="plan__price"><span data-price-3="26900" data-price-1="12900">26 900 ₽</span><small>за человека</small></div>
+            <ul class="plan__list">
+              <li>Всё из «Комфорта»</li>
+              <li>Глэмпинг и трансфер</li>
+              <li>Backstage и meet &amp; greet</li>
+              <li>Мерч-набор 2027</li>
+            </ul>
+            <button class="btn btn--ghost btn--full plan__btn" type="button" data-plan="Резидент" data-term="3">Выбрать «Резидент»</button>
+          </article>
+        </div>
+        <p class="tickets__note">Билеты именные, но можно передать другому человеку через личный кабинет. Дети до 7 лет — бесплатно в сопровождении взрослых.</p>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">07 — вопросы</span>
+          <span class="section__meta">коротко о главном</span>
+        </div>
+        <h2 class="h2" data-reveal>Отвечаем <em>честно</em></h2>
+
+        <div class="faq__list" data-reveal>
+          <div class="faq__item">
+            <button class="faq__q" type="button" aria-expanded="false">
+              <span>Где и когда проходит фестиваль?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq__a"><div class="faq__a-inner"><p>14–16 августа 2027 года, Карелия, берег Ладожского озера. Точные координаты и схему проезда пришлём на почту после покупки билета.</p></div></div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__q" type="button" aria-expanded="false">
+              <span>Как добраться до площадки?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq__a"><div class="faq__a-inner"><p>Из Москвы и Санкт-Петербурга ходят организованные трансферы. На машине — по трассе до указателя фестиваля, парковка находится в 10 минутах от входа.</p></div></div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__q" type="button" aria-expanded="false">
+              <span>Можно ли приехать со своей палаткой?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq__a"><div class="faq__a-inner"><p>Да, кемпинг входит в билет «Комфорт» и «Резидент». Для «Стандарта» место в кемпинге можно докупить отдельно в конструкторе. Территория охраняется круглосуточно.</p></div></div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__q" type="button" aria-expanded="false">
+              <span>Что с едой и водой?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq__a"><div class="faq__a-inner"><p>На территории работают фудкорт, вегетарианские точки и кофе. Вода бесплатная, можно набирать в свою бутылку. Своя еда и напитки — без ограничений, кроме стеклянной тары.</p></div></div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__q" type="button" aria-expanded="false">
+              <span>Можно ли с детьми?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq__a"><div class="faq__a-inner"><p>Да, до 18:00 на территории работает детская зона с мастер-классами. Дети до 7 лет проходят бесплатно в сопровождении взрослого. Ночные сеты — строго 18+.</p></div></div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__q" type="button" aria-expanded="false">
+              <span>Можно ли вернуть билет?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq__a"><div class="faq__a-inner"><p>До 1 августа 2027 года вернём полную стоимость за вычетом сервисного сбора. Позже билет можно передать другому человеку или обменять на следующий год.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__info" data-reveal>
+          <span class="eyebrow">08 — заявка</span>
+          <h2 class="h2">Забронируй своё <em>лето</em></h2>
+          <p class="contact__lead">Оставь заявку, и мы пришлём подборку билетов, схему проезда и ответим на вопросы. Без спама и звонков в неурочное время.</p>
+
+          <ul class="contact__list">
+            <li><span>Почта</span><a href="mailto:hello@sunstatic.ru">hello@sunstatic.ru</a></li>
+            <li><span>Телефон</span><a href="tel:+78005553535">+7 800 555-35-35</a></li>
+            <li><span>Локация</span><p>Карелия, берег Ладожского озера</p></li>
+          </ul>
+
+          <div class="socials" aria-label="Социальные сети">
+            <a href="#" aria-label="Telegram">TG</a>
+            <a href="#" aria-label="ВКонтакте">VK</a>
+            <a href="#" aria-label="YouTube">YT</a>
+          </div>
+        </div>
+
+        <div class="contact__form-wrap" data-reveal style="--d:.1s">
+          <form id="leadForm" novalidate>
+            <div class="field">
+              <label for="leadName">Имя</label>
+              <input id="leadName" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="name">
+              <span class="field__error" data-error-for="leadName"></span>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="leadEmail">Email</label>
+                <input id="leadEmail" name="email" type="email" placeholder="you@example.com" autocomplete="email" inputmode="email">
+                <span class="field__error" data-error-for="leadEmail"></span>
+              </div>
+              <div class="field">
+                <label for="leadPhone">Телефон</label>
+                <input id="leadPhone" name="phone" type="tel" placeholder="+7 900 000-00-00" autocomplete="tel" inputmode="tel">
+                <span class="field__error" data-error-for="leadPhone"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="leadTicket">Формат билета</label>
+              <select id="leadTicket" name="ticket">
+                <option value="Стандарт">Стандарт</option>
+                <option value="Комфорт" selected>Комфорт</option>
+                <option value="Резидент">Резидент</option>
+                <option value="Пока не знаю">Пока не знаю</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="leadMessage">Комментарий <span>(необязательно)</span></label>
+              <textarea id="leadMessage" name="message" rows="3" placeholder="Например: нужен трансфер из Москвы"></textarea>
+            </div>
+
+            <label class="checkbox">
+              <input id="leadConsent" name="consent" type="checkbox">
+              <span class="checkbox__box" aria-hidden="true"></span>
+              <span>Согласен с <a href="#privacy" class="link-inline" data-open-modal="privacyModal">политикой конфиденциальности</a> и обработкой данных</span>
+            </label>
+            <span class="field__error" data-error-for="leadConsent"></span>
+
+            <button type="submit" class="btn btn--primary btn--full" id="leadSubmit">Отправить заявку</button>
+            <p class="form__note">Ответим в течение дня и пришлём детали по билетам.</p>
+          </form>
+
+          <div class="form-success" id="leadSuccess" hidden>
+            <span class="form-success__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+            </span>
+            <h3>Заявка отправлена</h3>
+            <p id="leadSuccessText">Спасибо! Мы свяжемся с вами в течение дня.</p>
+            <button type="button" class="btn btn--ghost btn--full" id="leadAgain">Отправить ещё одну</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__top">
+      <div class="footer__brand">
+        <a href="#top" class="logo" aria-label="Sun and Static — на главную">
+          <span class="logo__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="38" height="38" fill="none">
+              <circle cx="20" cy="18" r="10" fill="url(#logoGrad2)"/>
+              <path d="M4 30h6l2-5 3 10 3-14 3 16 3-11 2 4h8" stroke="#c8ff5e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs>
+                <linearGradient id="logoGrad2" x1="8" y1="8" x2="32" y2="30" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#ffb347"/>
+                  <stop offset=".55" stop-color="#ff5f6d"/>
+                  <stop offset="1" stop-color="#7b6cff"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <span class="logo__text">SUN <span>&amp;</span> STATIC</span>
+        </a>
+        <p>Музыка на границе света и шума. Три дня на берегу Ладоги, которые хочется повторить.</p>
+        <div class="socials" aria-label="Социальные сети">
+          <a href="#" aria-label="Telegram">TG</a>
+          <a href="#" aria-label="ВКонтакте">VK</a>
+          <a href="#" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+
+      <div class="footer__cols">
+        <div>
+          <span class="footer__title">Фестиваль</span>
+          <a href="#about">О фестивале</a>
+          <a href="#stages">Сцены</a>
+          <a href="#lineup">Лайн-ап</a>
+          <a href="#atmosphere">Атмосфера</a>
+        </div>
+        <div>
+          <span class="footer__title">Гостям</span>
+          <a href="#builder">Собрать уикенд</a>
+          <a href="#tickets">Билеты</a>
+          <a href="#faq">Вопросы</a>
+          <a href="#contact">Контакты</a>
+        </div>
+        <div>
+          <span class="footer__title">Документы</span>
+          <a href="#privacy" data-open-modal="privacyModal">Политика конфиденциальности</a>
+          <a href="#" data-open-modal="privacyModal">Правила посещения</a>
+          <a href="#contact">Стать партнёром</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <span>© <span id="year">2027</span> Sun &amp; Static</span>
+      <span>18+ · Карелия, Ладога</span>
+      <button type="button" class="footer__privacy" data-open-modal="privacyModal">Политика конфиденциальности</button>
+    </div>
+  </footer>
+
+  <div class="modal" id="artistModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="artistModalTitle">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog modal__dialog--artist">
+      <button class="modal__close" type="button" data-close-modal aria-label="Закрыть">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="artist-modal">
+        <div class="artist-modal__media">
+          <img id="artistModalImg" src="" alt="">
+          <span class="artist-modal__day" id="artistModalDay"></span>
+        </div>
+        <div class="artist-modal__body">
+          <span class="eyebrow" id="artistModalMeta"></span>
+          <h3 id="artistModalTitle"></h3>
+          <p id="artistModalDesc"></p>
+          <ul class="artist-modal__facts">
+            <li><span>Сцена</span><strong id="artistModalStage"></strong></li>
+            <li><span>Время</span><strong id="artistModalTime"></strong></li>
+            <li><span>Жанр</span><strong id="artistModalGenre"></strong></li>
+          </ul>
+          <button class="btn btn--ghost btn--full" type="button" id="artistFavBtn">Добавить в избранное</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="bookingTitle">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button class="modal__close" type="button" data-close-modal aria-label="Закрыть">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <span class="eyebrow">заявка</span>
+      <h3 class="modal__title" id="bookingTitle">Заявка на билет</h3>
+      <p class="modal__sub" id="bookingSummary"></p>
+
+      <form id="bookingForm" novalidate>
+        <div class="field">
+          <label for="bookingName">Имя</label>
+          <input id="bookingName" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="name">
+          <span class="field__error" data-error-for="bookingName"></span>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="bookingPhone">Телефон</label>
+            <input id="bookingPhone" name="phone" type="tel" placeholder="+7 900 000-00-00" autocomplete="tel" inputmode="tel">
+            <span class="field__error" data-error-for="bookingPhone"></span>
+          </div>
+          <div class="field">
+            <label for="bookingEmail">Email</label>
+            <input id="bookingEmail" name="email" type="email" placeholder="you@example.com" autocomplete="email" inputmode="email">
+            <span class="field__error" data-error-for="bookingEmail"></span>
+          </div>
+        </div>
+        <label class="checkbox">
+          <input id="bookingConsent" name="consent" type="checkbox">
+          <span class="checkbox__box" aria-hidden="true"></span>
+          <span>Согласен с <a href="#privacy" class="link-inline" data-open-modal="privacyModal">политикой конфиденциальности</a></span>
+        </label>
+        <span class="field__error" data-error-for="bookingConsent"></span>
+        <button type="submit" class="btn btn--primary btn--full" id="bookingSubmit">Отправить заявку</button>
+      </form>
+
+      <div class="form-success" id="bookingSuccess" hidden>
+        <span class="form-success__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+        </span>
+        <h3>Готово, заявка у нас</h3>
+        <p id="bookingSuccessText">Мы свяжемся с вами и подтвердим детали.</p>
+        <button type="button" class="btn btn--ghost btn--full" data-close-modal>Закрыть</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="privacyModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="privacyTitle">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button class="modal__close" type="button" data-close-modal aria-label="Закрыть">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <span class="eyebrow">документы</span>
+      <h3 class="modal__title" id="privacyTitle">Политика конфиденциальности</h3>
+      <div class="privacy">
+        <p>Мы собираем только те данные, которые нужны для оформления заявки: имя, телефон, email и пожелания по билетам. Данные не передаются третьим лицам, кроме сервисов, которые помогают обработать заявку.</p>
+        <p>Вы можете отозвать согласие на обработку данных в любой момент, написав на <a href="mailto:hello@sunstatic.ru">hello@sunstatic.ru</a>. Мы удалим информацию в течение трёх рабочих дней.</p>
+        <p>Сайт использует локальное хранилище браузера, чтобы запомнить избранных артистов. Эти данные остаются на вашем устройстве и нам не передаются.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span id="toastText"></span>
+  </div>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Наверх">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="index.js"></script>
+</body>
+</html>
